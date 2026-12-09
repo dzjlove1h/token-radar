@@ -1,4 +1,10 @@
-# Token Radar — make.fun bounty token-radar-01 (entry draft, NOT submitted)
+# Token Radar — make.fun bounty token-radar-01
+
+[![make.fun · token-radar-01](https://make.fun/badge/token-radar-01.svg)](https://make.fun/bounty/token-radar-01?utm_source=github&utm_medium=readme&utm_campaign=token-radar-01)
+[![rank](https://make.fun/badge/token-radar-01/dzjlove1h/token-radar/rank.svg)](https://make.fun/bounty/token-radar-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=token-radar-01)
+[![reward](https://make.fun/badge/token-radar-01/dzjlove1h/token-radar/reward.svg)](https://make.fun/bounty/token-radar-01?utm_source=github&utm_medium=readme&utm_campaign=token-radar-01)
+
+Entry for make.fun bounty [`token-radar-01`](https://make.fun/bounty/token-radar-01).
 
 Account: @zhenjie-dong (make.fun) / GitHub dzjlove1h (linked).
 Deadline: 2026-12-14 18:00 CST. Prize $1,325, 10 paid places (1st $1,000 / 2nd–5th $50 / 6th–10th $25).
